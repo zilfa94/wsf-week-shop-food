@@ -4,7 +4,7 @@
  "storeName": "Lidl — offres en supermarché (France entière)",
  "postalCode": "",
  "source": "store",
- "scrapedAt": "2026-11-30T16:21:58.423Z",
+ "scrapedAt": "2026-12-01T23:18:56.643Z",
  "scraperVersion": "0.1.0",
  "prices": [
   {
@@ -496,6 +496,18 @@
    "packSize": 0.3,
    "packLabel": "300 g",
    "url": "https://www.lidl.fr/p/deluxe-noix-de-saint-jacques-avec-corail/p11810712",
+   "validFrom": "2026-11-26",
+   "promo": true
+  },
+  {
+   "ingredientId": "pomme",
+   "productName": "Pomme Pink Lady® 6 fruits",
+   "price": 2.49,
+   "unitPrice": 2.49,
+   "unit": "piece",
+   "packSize": 1,
+   "packLabel": "La barquette de 6 fruits",
+   "url": "https://www.lidl.fr/p/pomme-pink-lady-6-fruits/p66000246",
    "validFrom": "2026-11-26",
    "promo": true
   }
