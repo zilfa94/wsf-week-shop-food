@@ -4,7 +4,7 @@
  "storeName": "Lidl — offres en supermarché (France entière)",
  "postalCode": "",
  "source": "store",
- "scrapedAt": "2026-12-01T23:18:56.643Z",
+ "scrapedAt": "2026-12-03T04:27:17.876Z",
  "scraperVersion": "0.1.0",
  "prices": [
   {
@@ -21,26 +21,14 @@
   },
   {
    "ingredientId": "pomme_de_terre",
-   "productName": "Pomme de terre à chair ferme",
-   "price": 3.02,
-   "unitPrice": 1.51,
+   "productName": "QUALITÉ SUISSE Pomme de terre à chair ferme",
+   "price": 2.49,
+   "unitPrice": 1,
    "unit": "kg",
-   "packSize": 2,
-   "packLabel": "Le filet de 2 kg",
-   "url": "https://www.lidl.fr/p/pomme-de-terre-a-chair-ferme/p11029604",
-   "validFrom": "2026-11-26",
-   "promo": true
-  },
-  {
-   "ingredientId": "salade",
-   "productName": "Sucrine",
-   "price": 0.99,
-   "unitPrice": 0.99,
-   "unit": "piece",
-   "packSize": 1,
-   "packLabel": "Le sachet de 3 fruits",
-   "url": "https://www.lidl.fr/p/sucrine/p11029873",
-   "validFrom": "2026-11-26",
+   "packSize": 2.5,
+   "packLabel": "Le filet de 2,5 kg",
+   "url": "https://www.lidl.fr/p/qualite-suisse-pomme-de-terre-a-chair-ferme/p11029598",
+   "validFrom": "2026-12-03",
    "promo": true
   },
   {
@@ -80,27 +68,27 @@
    "promo": true
   },
   {
-   "ingredientId": "croissant",
-   "productName": "MANO DUONA Croissant pur beurre",
-   "price": 0.38,
-   "unitPrice": 7.08,
-   "unit": "kg",
-   "packSize": 0.054,
-   "packLabel": "L’unité",
-   "url": "https://www.lidl.fr/p/mano-duona-croissant-pur-beurre/p11150398",
-   "validFrom": "2026-11-26",
+   "ingredientId": "avocat",
+   "productName": "Avocat",
+   "price": 0.69,
+   "unitPrice": 0.69,
+   "unit": "piece",
+   "packSize": 1,
+   "packLabel": "La pièce",
+   "url": "https://www.lidl.fr/p/avocat/p11150914",
+   "validFrom": "2026-12-03",
    "promo": true
   },
   {
-   "ingredientId": "huile_olive",
-   "productName": "DELUXE Huile d'olive",
-   "price": 7.99,
-   "unitPrice": 15.98,
-   "unit": "l",
-   "packSize": 0.5,
-   "packLabel": "50 cL",
-   "url": "https://www.lidl.fr/p/deluxe-huile-d-olive/p11209629",
-   "validFrom": "2026-11-26",
+   "ingredientId": "concombre",
+   "productName": "Concombre",
+   "price": 0.85,
+   "unitPrice": 0.85,
+   "unit": "piece",
+   "packSize": 1,
+   "packLabel": "La pièce",
+   "url": "https://www.lidl.fr/p/concombre/p11151055",
+   "validFrom": "2026-12-03",
    "promo": true
   },
   {
@@ -116,15 +104,15 @@
    "promo": true
   },
   {
-   "ingredientId": "pain",
-   "productName": "Baguette",
-   "price": 0.19,
-   "unitPrice": 0.75,
+   "ingredientId": "epinard",
+   "productName": "Epinard",
+   "price": 2.49,
+   "unitPrice": 4.98,
    "unit": "kg",
-   "packSize": 0.253,
-   "packLabel": "L’unité",
-   "url": "https://www.lidl.fr/p/baguette/p11256196",
-   "validFrom": "2026-11-26",
+   "packSize": 0.4,
+   "packLabel": "Le sachet de 400 g",
+   "url": "https://www.lidl.fr/p/epinard/p11259960",
+   "validFrom": "2026-11-12",
    "promo": true
   },
   {
@@ -137,30 +125,6 @@
    "packLabel": "1 kg",
    "url": "https://www.lidl.fr/p/l-etal-du-volailler-eminces-de-filet-de-poulet/p11328295",
    "validFrom": "2026-12-03",
-   "promo": true
-  },
-  {
-   "ingredientId": "pain_mie",
-   "productName": "Maître Jean-Pierre Pain de mie grandes tranches",
-   "price": 0.64,
-   "unitPrice": 1.49,
-   "unit": "kg",
-   "packSize": 0.43,
-   "packLabel": "Le 2e produit",
-   "url": "https://www.lidl.fr/p/maitre-jean-pierre-pain-de-mie-grandes-tranches/p11340615",
-   "validFrom": "2026-11-26",
-   "promo": true
-  },
-  {
-   "ingredientId": "poulet_blanc",
-   "productName": "L'ÉTAL DU VOLAILLER Émincés de filet de poulet",
-   "price": 4.79,
-   "unitPrice": 9.58,
-   "unit": "kg",
-   "packSize": 0.5,
-   "packLabel": "500 g",
-   "url": "https://www.lidl.fr/p/l-etal-du-volailler-eminces-de-filet-de-poulet/p11361815",
-   "validFrom": "2026-11-26",
    "promo": true
   },
   {
@@ -185,18 +149,6 @@
    "packLabel": "1,5 kg",
    "url": "https://www.lidl.fr/p/l-etal-du-volailler-filets-de-poulet/p11439484",
    "validFrom": "2026-12-03",
-   "promo": true
-  },
-  {
-   "ingredientId": "dinde_escalope",
-   "productName": "L'ÉTAL DU VOLAILLER Filet de dinde",
-   "price": 8.49,
-   "unitPrice": 8.49,
-   "unit": "kg",
-   "packSize": 1,
-   "packLabel": "1 kg",
-   "url": "https://www.lidl.fr/p/l-etal-du-volailler-filet-de-dinde/p11439707",
-   "validFrom": "2026-11-26",
    "promo": true
   },
   {
@@ -320,30 +272,6 @@
    "promo": true
   },
   {
-   "ingredientId": "poulet_cuisse",
-   "productName": "L'ÉTAL DU VOLAILLER Hauts de cuisse de poulet",
-   "price": 6.99,
-   "unitPrice": 3.5,
-   "unit": "kg",
-   "packSize": 2,
-   "packLabel": "2 kg",
-   "url": "https://www.lidl.fr/p/l-etal-du-volailler-hauts-de-cuisse-de-poulet/p11449456",
-   "validFrom": "2026-11-26",
-   "promo": true
-  },
-  {
-   "ingredientId": "poulet_cuisse",
-   "productName": "L'étal du Volailler Pilons de poulet",
-   "price": 5.25,
-   "unitPrice": 3.5,
-   "unit": "kg",
-   "packSize": 1.5,
-   "packLabel": "1,5 kg",
-   "url": "https://www.lidl.fr/p/l-etal-du-volailler-pilons-de-poulet/p11449644",
-   "validFrom": "2026-11-26",
-   "promo": true
-  },
-  {
    "ingredientId": "crevette",
    "productName": "DELUXE Cassolette au colin d'alaska, noix de saint jacques et crevettes",
    "price": 7.79,
@@ -365,66 +293,6 @@
    "packLabel": "175 g",
    "url": "https://www.lidl.fr/p/comte-aop/p11501928",
    "validFrom": "2026-12-03",
-   "promo": true
-  },
-  {
-   "ingredientId": "confiture",
-   "productName": "DELUXE Confiture de Noël",
-   "price": 1.99,
-   "unitPrice": 6.42,
-   "unit": "kg",
-   "packSize": 0.31,
-   "packLabel": "310 g",
-   "url": "https://www.lidl.fr/p/deluxe-confiture-de-noel/p11502211",
-   "validFrom": "2026-11-26",
-   "promo": true
-  },
-  {
-   "ingredientId": "boeuf_hache",
-   "productName": "L'ÉTAL DU BOUCHER Steaks hachés",
-   "price": 13.99,
-   "unitPrice": 13.99,
-   "unit": "kg",
-   "packSize": 1,
-   "packLabel": "1 kg",
-   "url": "https://www.lidl.fr/p/l-etal-du-boucher-steaks-haches/p11502755",
-   "validFrom": "2026-11-26",
-   "promo": true
-  },
-  {
-   "ingredientId": "confiture",
-   "productName": "DELUXE Confiture fraise Litchi",
-   "price": 2.49,
-   "unitPrice": 8.03,
-   "unit": "kg",
-   "packSize": 0.31,
-   "packLabel": "310 g",
-   "url": "https://www.lidl.fr/p/deluxe-confiture-fraise-litchi/p11502894",
-   "validFrom": "2026-11-26",
-   "promo": true
-  },
-  {
-   "ingredientId": "piment_en_poudre",
-   "productName": "DELUXE Confit mangues piment d'espelette",
-   "price": 0.99,
-   "unitPrice": 9,
-   "unit": "kg",
-   "packSize": 0.11,
-   "packLabel": "110 g",
-   "url": "https://www.lidl.fr/p/deluxe-confit-mangues-piment-d-espelette/p11503646",
-   "validFrom": "2026-11-26",
-   "promo": true
-  },
-  {
-   "ingredientId": "crevette",
-   "productName": "- Gambas ASC entière cuites",
-   "price": 8.99,
-   "unitPrice": 8.99,
-   "unit": "kg",
-   "packSize": 1,
-   "packLabel": "1 kg",
-   "url": "https://www.lidl.fr/p/gambas-asc-entiere-cuites/p11503960",
-   "validFrom": "2026-11-26",
    "promo": true
   },
   {
@@ -452,30 +320,6 @@
    "promo": true
   },
   {
-   "ingredientId": "citron",
-   "productName": "Tourtel Twist citron sans sucre",
-   "price": 2.69,
-   "unitPrice": 2.18,
-   "unit": "l",
-   "packSize": 1.234,
-   "packLabel": "Le 2e produit",
-   "url": "https://www.lidl.fr/p/tourtel-twist-citron-sans-sucre/p11574818",
-   "validFrom": "2026-11-26",
-   "promo": true
-  },
-  {
-   "ingredientId": "thon_boite",
-   "productName": "NIXE Morceaux de thon au naturel",
-   "price": 2.99,
-   "unitPrice": 11.69,
-   "unit": "kg",
-   "packSize": 0.256,
-   "packLabel": "Le 2e produit",
-   "url": "https://www.lidl.fr/p/nixe-morceaux-de-thon-au-naturel/p11654106",
-   "validFrom": "2026-11-26",
-   "promo": true
-  },
-  {
    "ingredientId": "boeuf_hache",
    "productName": "L'ÉTAL DU BOUCHER Steak haché",
    "price": 23.79,
@@ -485,30 +329,6 @@
    "packLabel": "2 kg",
    "url": "https://www.lidl.fr/p/l-etal-du-boucher-steak-hache/p11654976",
    "validFrom": "2026-12-03",
-   "promo": true
-  },
-  {
-   "ingredientId": "lentilles_corail",
-   "productName": "DELUXE Noix de Saint-Jacques avec corail",
-   "price": 6.99,
-   "unitPrice": 23.3,
-   "unit": "kg",
-   "packSize": 0.3,
-   "packLabel": "300 g",
-   "url": "https://www.lidl.fr/p/deluxe-noix-de-saint-jacques-avec-corail/p11810712",
-   "validFrom": "2026-11-26",
-   "promo": true
-  },
-  {
-   "ingredientId": "pomme",
-   "productName": "Pomme Pink Lady® 6 fruits",
-   "price": 2.49,
-   "unitPrice": 2.49,
-   "unit": "piece",
-   "packSize": 1,
-   "packLabel": "La barquette de 6 fruits",
-   "url": "https://www.lidl.fr/p/pomme-pink-lady-6-fruits/p66000246",
-   "validFrom": "2026-11-26",
    "promo": true
   }
  ]
