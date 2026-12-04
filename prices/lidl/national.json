@@ -4,7 +4,7 @@
  "storeName": "Lidl — offres en supermarché (France entière)",
  "postalCode": "",
  "source": "store",
- "scrapedAt": "2026-12-03T04:27:17.876Z",
+ "scrapedAt": "2026-12-04T05:39:07.714Z",
  "scraperVersion": "0.1.0",
  "prices": [
   {
@@ -29,6 +29,18 @@
    "packLabel": "Le filet de 2,5 kg",
    "url": "https://www.lidl.fr/p/qualite-suisse-pomme-de-terre-a-chair-ferme/p11029598",
    "validFrom": "2026-12-03",
+   "promo": true
+  },
+  {
+   "ingredientId": "pomme",
+   "productName": "HARVEST BASKET Pommes Duchesse",
+   "price": 0.99,
+   "unitPrice": 1.65,
+   "unit": "kg",
+   "packSize": 0.6,
+   "packLabel": "600 g",
+   "url": "https://www.lidl.fr/p/harvest-basket-pommes-duchesse/p11030579",
+   "validFrom": "2026-12-10",
    "promo": true
   },
   {
@@ -68,6 +80,18 @@
    "promo": true
   },
   {
+   "ingredientId": "mascarpone",
+   "productName": "Milbona Mascarpone",
+   "price": 2.75,
+   "unitPrice": 5.5,
+   "unit": "kg",
+   "packSize": 0.5,
+   "packLabel": "500 g",
+   "url": "https://www.lidl.fr/p/milbona-mascarpone/p11143991",
+   "validFrom": "2026-12-10",
+   "promo": true
+  },
+  {
    "ingredientId": "avocat",
    "productName": "Avocat",
    "price": 0.69,
@@ -92,15 +116,27 @@
    "promo": true
   },
   {
-   "ingredientId": "lentilles",
-   "productName": "FRESHONA Lentilles",
-   "price": 0.98,
-   "unitPrice": 1.85,
+   "ingredientId": "huile_olive",
+   "productName": "PRIMADONNA Huile d'olive vierge extra",
+   "price": 7.99,
+   "unitPrice": 5.33,
+   "unit": "l",
+   "packSize": 1.5,
+   "packLabel": "1,5 L",
+   "url": "https://www.lidl.fr/p/primadonna-huile-d-olive-vierge-extra/p11252724",
+   "validFrom": "2026-12-10",
+   "promo": true
+  },
+  {
+   "ingredientId": "fruits_rouges_surgeles",
+   "productName": "DELUXE Bûche fruits rouges",
+   "price": 3.99,
+   "unitPrice": 7.82,
    "unit": "kg",
-   "packSize": 0.53,
-   "packLabel": "530 g (PNE)",
-   "url": "https://www.lidl.fr/p/freshona-lentilles/p11252387",
-   "validFrom": "2026-12-03",
+   "packSize": 0.556,
+   "packLabel": "510 / 556 g",
+   "url": "https://www.lidl.fr/p/deluxe-buche-fruits-rouges/p11254400",
+   "validFrom": "2026-12-10",
    "promo": true
   },
   {
@@ -116,6 +152,30 @@
    "promo": true
   },
   {
+   "ingredientId": "parmesan",
+   "productName": "DELUXE Parmigiano Reggiano",
+   "price": 2.99,
+   "unitPrice": 29.9,
+   "unit": "kg",
+   "packSize": 0.1,
+   "packLabel": "100 g",
+   "url": "https://www.lidl.fr/p/deluxe-parmigiano-reggiano/p11316163",
+   "validFrom": "2026-12-10",
+   "promo": true
+  },
+  {
+   "ingredientId": "camembert",
+   "productName": "- Camembert di Buffala truffe",
+   "price": 3.99,
+   "unitPrice": 26.6,
+   "unit": "kg",
+   "packSize": 0.15,
+   "packLabel": "150 g",
+   "url": "https://www.lidl.fr/p/camembert-di-buffala-truffe/p11317227",
+   "validFrom": "2026-12-10",
+   "promo": true
+  },
+  {
    "ingredientId": "poulet_blanc",
    "productName": "L’ÉTAL DU VOLAILLER Émincés de filet de poulet",
    "price": 8.99,
@@ -125,6 +185,30 @@
    "packLabel": "1 kg",
    "url": "https://www.lidl.fr/p/l-etal-du-volailler-eminces-de-filet-de-poulet/p11328295",
    "validFrom": "2026-12-03",
+   "promo": true
+  },
+  {
+   "ingredientId": "poulet_blanc",
+   "productName": "L’ÉTAL DU VOLAILLER Fines escalopes de poulet",
+   "price": 9.99,
+   "unitPrice": 9.99,
+   "unit": "kg",
+   "packSize": 1,
+   "packLabel": "1 kg",
+   "url": "https://www.lidl.fr/p/l-etal-du-volailler-fines-escalopes-de-poulet/p11355238",
+   "validFrom": "2026-12-10",
+   "promo": true
+  },
+  {
+   "ingredientId": "oeuf",
+   "productName": "Deluxe Œufs de truite",
+   "price": 4.99,
+   "unitPrice": 62.38,
+   "unit": "kg",
+   "packSize": 0.08,
+   "packLabel": "80 g",
+   "url": "https://www.lidl.fr/p/deluxe-oeufs-de-truite/p11434866",
+   "validFrom": "2026-12-10",
    "promo": true
   },
   {
@@ -164,6 +248,18 @@
    "promo": true
   },
   {
+   "ingredientId": "tomate",
+   "productName": "L'étal du Boucher Tomates farcies",
+   "price": 3.64,
+   "unitPrice": 6.07,
+   "unit": "kg",
+   "packSize": 0.6,
+   "packLabel": "600 g",
+   "url": "https://www.lidl.fr/p/l-etal-du-boucher-tomates-farcies/p11439916",
+   "validFrom": "2026-12-10",
+   "promo": true
+  },
+  {
    "ingredientId": "porc_echine",
    "productName": "L'étal du Boucher 15 côtes de porc premières",
    "price": 11.99,
@@ -173,6 +269,18 @@
    "packLabel": "2,1 kg",
    "url": "https://www.lidl.fr/p/l-etal-du-boucher-15-cotes-de-porc-premieres/p11441826",
    "validFrom": "2026-12-03",
+   "promo": true
+  },
+  {
+   "ingredientId": "jambon_blanc",
+   "productName": "Saint Alby Jambon supérieur",
+   "price": 1.61,
+   "unitPrice": 11.5,
+   "unit": "kg",
+   "packSize": 0.14,
+   "packLabel": "140 g",
+   "url": "https://www.lidl.fr/p/saint-alby-jambon-superieur/p11445157",
+   "validFrom": "2026-12-10",
    "promo": true
   },
   {
@@ -296,6 +404,18 @@
    "promo": true
   },
   {
+   "ingredientId": "crevette",
+   "productName": "DELUXE Gambas sauvages géantes",
+   "price": 8.99,
+   "unitPrice": 17.98,
+   "unit": "kg",
+   "packSize": 0.5,
+   "packLabel": "500 g",
+   "url": "https://www.lidl.fr/p/deluxe-gambas-sauvages-geantes/p11503209",
+   "validFrom": "2026-12-10",
+   "promo": true
+  },
+  {
    "ingredientId": "riz_basmati",
    "productName": "Taureau Ailé riz basmati format familial",
    "price": 1.74,
@@ -305,6 +425,18 @@
    "packLabel": "Le 2e produit",
    "url": "https://www.lidl.fr/p/taureau-aile-riz-basmati-format-familial/p11504672",
    "validFrom": "2026-12-03",
+   "promo": true
+  },
+  {
+   "ingredientId": "fraise",
+   "productName": "Gelatelli Bûche vanille fraise",
+   "price": 5.49,
+   "unitPrice": 12.2,
+   "unit": "kg",
+   "packSize": 0.45,
+   "packLabel": "450 g",
+   "url": "https://www.lidl.fr/p/gelatelli-buche-vanille-fraise/p11505546",
+   "validFrom": "2026-12-10",
    "promo": true
   },
   {
@@ -329,6 +461,42 @@
    "packLabel": "2 kg",
    "url": "https://www.lidl.fr/p/l-etal-du-boucher-steak-hache/p11654976",
    "validFrom": "2026-12-03",
+   "promo": true
+  },
+  {
+   "ingredientId": "ail",
+   "productName": "BOURSIN Ail & fines herbes",
+   "price": 1.62,
+   "unitPrice": 9.7,
+   "unit": "kg",
+   "packSize": 0.167,
+   "packLabel": "Le 2e produit",
+   "url": "https://www.lidl.fr/p/boursin-ail-fines-herbes/p11663288",
+   "validFrom": "2026-12-10",
+   "promo": true
+  },
+  {
+   "ingredientId": "champignon",
+   "productName": "DELUXE Coquille St Jacques et crème champignon",
+   "price": 4.99,
+   "unitPrice": 22.68,
+   "unit": "kg",
+   "packSize": 0.22,
+   "packLabel": "220 g",
+   "url": "https://www.lidl.fr/p/deluxe-coquille-st-jacques-et-creme-champignon/p11809763",
+   "validFrom": "2026-12-10",
+   "promo": true
+  },
+  {
+   "ingredientId": "orange",
+   "productName": "DELUXE Emincés de Saumon fumé à l'Orange",
+   "price": 3.99,
+   "unitPrice": 39.9,
+   "unit": "kg",
+   "packSize": 0.1,
+   "packLabel": "100 g",
+   "url": "https://www.lidl.fr/p/deluxe-eminces-de-saumon-fume-a-l-orange/p11809768",
+   "validFrom": "2026-12-10",
    "promo": true
   }
  ]
