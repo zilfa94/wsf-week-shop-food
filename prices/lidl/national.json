@@ -4,7 +4,7 @@
  "storeName": "Lidl — offres en supermarché (France entière)",
  "postalCode": "",
  "source": "store",
- "scrapedAt": "2026-12-07T16:29:32.711Z",
+ "scrapedAt": "2026-12-08T16:04:09.542Z",
  "scraperVersion": "0.1.0",
  "prices": [
   {
@@ -17,18 +17,6 @@
    "packLabel": "Le 2e produit",
    "url": "https://www.lidl.fr/p/combino-sauces-tomates-italiennes/p11008957",
    "validFrom": "2026-12-03",
-   "promo": true
-  },
-  {
-   "ingredientId": "pomme",
-   "productName": "HARVEST BASKET Pommes Duchesse",
-   "price": 0.99,
-   "unitPrice": 1.65,
-   "unit": "kg",
-   "packSize": 0.6,
-   "packLabel": "600 g",
-   "url": "https://www.lidl.fr/p/harvest-basket-pommes-duchesse/p11030579",
-   "validFrom": "2026-12-10",
    "promo": true
   },
   {
@@ -449,6 +437,54 @@
    "packLabel": "100 g",
    "url": "https://www.lidl.fr/p/deluxe-eminces-de-saumon-fume-a-l-orange/p11809768",
    "validFrom": "2026-12-10",
+   "promo": true
+  },
+  {
+   "ingredientId": "pomme_de_terre",
+   "productName": "RYNECZEK LIDLA Pomme de terre à chair ferme",
+   "price": 2.49,
+   "unitPrice": 1,
+   "unit": "kg",
+   "packSize": 2.5,
+   "packLabel": "Le filet de 2,5 kg",
+   "url": "https://www.lidl.fr/p/ryneczek-lidla-pomme-de-terre-a-chair-ferme/p66000217",
+   "validFrom": "2026-12-03",
+   "promo": true
+  },
+  {
+   "ingredientId": "avocat",
+   "productName": "Avocat",
+   "price": 0.69,
+   "unitPrice": 0.69,
+   "unit": "piece",
+   "packSize": 1,
+   "packLabel": "La pièce",
+   "url": "https://www.lidl.fr/p/avocat/p66000232",
+   "validFrom": "2026-12-03",
+   "promo": true
+  },
+  {
+   "ingredientId": "concombre",
+   "productName": "Concombre",
+   "price": 0.85,
+   "unitPrice": 0.85,
+   "unit": "piece",
+   "packSize": 1,
+   "packLabel": "La pièce",
+   "url": "https://www.lidl.fr/p/concombre/p66000501",
+   "validFrom": "2026-12-03",
+   "promo": true
+  },
+  {
+   "ingredientId": "epinard",
+   "productName": "Epinard",
+   "price": 2.49,
+   "unitPrice": 4.98,
+   "unit": "kg",
+   "packSize": 0.4,
+   "packLabel": "Le sachet de 400 g",
+   "url": "https://www.lidl.fr/p/epinard/p66000553",
+   "validFrom": "2026-11-12",
    "promo": true
   }
  ]
