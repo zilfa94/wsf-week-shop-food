@@ -4,9 +4,45 @@
  "storeName": "Lidl — offres en supermarché (France entière)",
  "postalCode": "",
  "source": "store",
- "scrapedAt": "2026-12-10T20:25:20.359Z",
+ "scrapedAt": "2026-12-11T21:32:48.157Z",
  "scraperVersion": "0.1.0",
  "prices": [
+  {
+   "ingredientId": "saumon",
+   "productName": "OCEAN SEA Pavés de saumon avec peau",
+   "price": 8.23,
+   "unitPrice": 16.46,
+   "unit": "kg",
+   "packSize": 0.5,
+   "packLabel": "4 x 125 g",
+   "url": "https://www.lidl.fr/p/ocean-sea-paves-de-saumon-avec-peau/p11007253",
+   "validFrom": "2026-12-17",
+   "promo": true
+  },
+  {
+   "ingredientId": "pomme",
+   "productName": "HARVEST BASKET Pommes Duchesse",
+   "price": 0.99,
+   "unitPrice": 1.65,
+   "unit": "kg",
+   "packSize": 0.6,
+   "packLabel": "600 g",
+   "url": "https://www.lidl.fr/p/harvest-basket-pommes-duchesse/p11030579",
+   "validFrom": "2026-11-05",
+   "promo": true
+  },
+  {
+   "ingredientId": "saumon",
+   "productName": "DELUXE Demi-filet de saumon avec peau",
+   "price": 12.99,
+   "unitPrice": 21.65,
+   "unit": "kg",
+   "packSize": 0.6,
+   "packLabel": "600 g",
+   "url": "https://www.lidl.fr/p/deluxe-demi-filet-de-saumon-avec-peau/p11040321",
+   "validFrom": "2026-12-17",
+   "promo": true
+  },
   {
    "ingredientId": "mascarpone",
    "productName": "Milbona Mascarpone",
@@ -104,6 +140,43 @@
    "promo": true
   },
   {
+   "ingredientId": "lardons",
+   "productName": "SAINT ALBY Lardons fumés",
+   "price": 1.27,
+   "unitPrice": 6.35,
+   "unit": "kg",
+   "packSize": 0.2,
+   "packLabel": "2 x 100 g",
+   "url": "https://www.lidl.fr/p/saint-alby-lardons-fumes/p11435601",
+   "validFrom": "2026-12-12",
+   "promo": true,
+   "validUntil": "2026-12-13"
+  },
+  {
+   "ingredientId": "agneau_epaule",
+   "productName": "L'ÉTAL DU BOUCHER Gigot d'agneau",
+   "price": 13.49,
+   "unitPrice": 13.49,
+   "unit": "kg",
+   "packSize": 2.4,
+   "packLabel": "La pièce d’environ 1,5 à 2,4 kg",
+   "url": "https://www.lidl.fr/p/l-etal-du-boucher-gigot-d-agneau/p11437235",
+   "validFrom": "2026-11-19",
+   "promo": true
+  },
+  {
+   "ingredientId": "steak_boeuf",
+   "productName": "L’ÉTAL DU BOUCHER 1 faux-filet***",
+   "price": 3.83,
+   "unitPrice": 22.53,
+   "unit": "kg",
+   "packSize": 0.17,
+   "packLabel": "170 g",
+   "url": "https://www.lidl.fr/p/l-etal-du-boucher-1-faux-filet/p11439817",
+   "validFrom": "2026-12-17",
+   "promo": true
+  },
+  {
    "ingredientId": "tomate",
    "productName": "L'étal du Boucher Tomates farcies",
    "price": 3.64,
@@ -125,6 +198,31 @@
    "packLabel": "140 g",
    "url": "https://www.lidl.fr/p/saint-alby-jambon-superieur/p11445157",
    "validFrom": "2026-12-10",
+   "promo": true
+  },
+  {
+   "ingredientId": "sel",
+   "productName": "DELUXE Foie gras de canard entier au sel de guerande",
+   "price": 17.99,
+   "unitPrice": 59.97,
+   "unit": "kg",
+   "packSize": 0.3,
+   "packLabel": "300 g",
+   "url": "https://www.lidl.fr/p/deluxe-foie-gras-de-canard-entier-au-sel-de-guerande/p11448932",
+   "validFrom": "2026-12-17",
+   "promo": true,
+   "validUntil": "2026-12-21"
+  },
+  {
+   "ingredientId": "crevette",
+   "productName": "- Gambas crues ASC",
+   "price": 9.99,
+   "unitPrice": 12.49,
+   "unit": "kg",
+   "packSize": 0.8,
+   "packLabel": "800 g",
+   "url": "https://www.lidl.fr/p/gambas-crues-asc/p11450045",
+   "validFrom": "2026-12-17",
    "promo": true
   },
   {
@@ -185,6 +283,30 @@
    "packLabel": "100 g",
    "url": "https://www.lidl.fr/p/deluxe-eminces-de-saumon-fume-a-l-orange/p11809768",
    "validFrom": "2026-12-10",
+   "promo": true
+  },
+  {
+   "ingredientId": "beurre",
+   "productName": "- Beurre moulé aux cristaux de sel Gurérande",
+   "price": 1.95,
+   "unitPrice": 7.8,
+   "unit": "kg",
+   "packSize": 0.25,
+   "packLabel": "250 g",
+   "url": "https://www.lidl.fr/p/beurre-moule-aux-cristaux-de-sel-gurerande/p12180776",
+   "validFrom": "2026-12-17",
+   "promo": true
+  },
+  {
+   "ingredientId": "miel",
+   "productName": "- Sapin moelleux au miel",
+   "price": 2.99,
+   "unitPrice": 9.97,
+   "unit": "kg",
+   "packSize": 0.3,
+   "packLabel": "300 g",
+   "url": "https://www.lidl.fr/p/sapin-moelleux-au-miel/p12324224",
+   "validFrom": "2026-12-17",
    "promo": true
   }
  ]
