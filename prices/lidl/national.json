@@ -4,7 +4,7 @@
  "storeName": "Lidl — offres en supermarché (France entière)",
  "postalCode": "",
  "source": "store",
- "scrapedAt": "2026-12-13T19:37:19.827Z",
+ "scrapedAt": "2026-12-14T21:49:14.343Z",
  "scraperVersion": "0.1.0",
  "prices": [
   {
@@ -17,18 +17,6 @@
    "packLabel": "4 x 125 g",
    "url": "https://www.lidl.fr/p/ocean-sea-paves-de-saumon-avec-peau/p11007253",
    "validFrom": "2026-12-17",
-   "promo": true
-  },
-  {
-   "ingredientId": "pomme",
-   "productName": "HARVEST BASKET Pommes Duchesse",
-   "price": 0.99,
-   "unitPrice": 1.65,
-   "unit": "kg",
-   "packSize": 0.6,
-   "packLabel": "600 g",
-   "url": "https://www.lidl.fr/p/harvest-basket-pommes-duchesse/p11030579",
-   "validFrom": "2026-11-05",
    "promo": true
   },
   {
@@ -52,18 +40,6 @@
    "packSize": 0.5,
    "packLabel": "500 g",
    "url": "https://www.lidl.fr/p/milbona-mascarpone/p11143991",
-   "validFrom": "2026-12-10",
-   "promo": true
-  },
-  {
-   "ingredientId": "pomme_de_terre",
-   "productName": "MATRIKET Pomme de terre",
-   "price": 2.49,
-   "unitPrice": 1.25,
-   "unit": "kg",
-   "packSize": 2,
-   "packLabel": "Le filet de 2 kg",
-   "url": "https://www.lidl.fr/p/matriket-pomme-de-terre/p11151190",
    "validFrom": "2026-12-10",
    "promo": true
   },
@@ -128,18 +104,6 @@
    "promo": true
   },
   {
-   "ingredientId": "oeuf",
-   "productName": "Deluxe Œufs de truite",
-   "price": 4.99,
-   "unitPrice": 62.38,
-   "unit": "kg",
-   "packSize": 0.08,
-   "packLabel": "80 g",
-   "url": "https://www.lidl.fr/p/deluxe-oeufs-de-truite/p11434866",
-   "validFrom": "2026-11-26",
-   "promo": true
-  },
-  {
    "ingredientId": "lardons",
    "productName": "SAINT ALBY Lardons fumés",
    "price": 1.27,
@@ -148,20 +112,7 @@
    "packSize": 0.2,
    "packLabel": "2 x 100 g",
    "url": "https://www.lidl.fr/p/saint-alby-lardons-fumes/p11435601",
-   "validFrom": "2026-12-12",
-   "promo": true,
-   "validUntil": "2026-12-13"
-  },
-  {
-   "ingredientId": "agneau_epaule",
-   "productName": "L'ÉTAL DU BOUCHER Gigot d'agneau",
-   "price": 13.49,
-   "unitPrice": 13.49,
-   "unit": "kg",
-   "packSize": 2.4,
-   "packLabel": "La pièce d’environ 1,5 à 2,4 kg",
-   "url": "https://www.lidl.fr/p/l-etal-du-boucher-gigot-d-agneau/p11437235",
-   "validFrom": "2026-11-19",
+   "validFrom": "2026-12-17",
    "promo": true
   },
   {
@@ -287,7 +238,7 @@
   },
   {
    "ingredientId": "beurre",
-   "productName": "- Beurre moulé aux cristaux de sel Gurérande",
+   "productName": "Beurre moulé aux cristaux de sel Gurérande",
    "price": 1.95,
    "unitPrice": 7.8,
    "unit": "kg",
@@ -299,7 +250,7 @@
   },
   {
    "ingredientId": "miel",
-   "productName": "- Sapin moelleux au miel",
+   "productName": "Sapin moelleux au miel",
    "price": 2.99,
    "unitPrice": 9.97,
    "unit": "kg",
