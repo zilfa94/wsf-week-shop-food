@@ -4,7 +4,7 @@
  "storeName": "Lidl — offres en supermarché (France entière)",
  "postalCode": "",
  "source": "store",
- "scrapedAt": "2026-12-14T21:49:14.343Z",
+ "scrapedAt": "2026-12-16T00:49:57.688Z",
  "scraperVersion": "0.1.0",
  "prices": [
   {
@@ -33,13 +33,13 @@
   },
   {
    "ingredientId": "mascarpone",
-   "productName": "Milbona Mascarpone",
+   "productName": "LATTERIA Mascarpone",
    "price": 2.75,
    "unitPrice": 5.5,
    "unit": "kg",
    "packSize": 0.5,
    "packLabel": "500 g",
-   "url": "https://www.lidl.fr/p/milbona-mascarpone/p11143991",
+   "url": "https://www.lidl.fr/p/latteria-mascarpone/p11143991",
    "validFrom": "2026-12-10",
    "promo": true
   },
@@ -81,7 +81,7 @@
   },
   {
    "ingredientId": "camembert",
-   "productName": "- Camembert di Buffala truffe",
+   "productName": "Camembert di Buffala truffe",
    "price": 3.99,
    "unitPrice": 26.6,
    "unit": "kg",
@@ -129,7 +129,7 @@
   },
   {
    "ingredientId": "tomate",
-   "productName": "L'étal du Boucher Tomates farcies",
+   "productName": "L'ÉTAL DU BOUCHER Tomates farcies",
    "price": 3.64,
    "unitPrice": 6.07,
    "unit": "kg",
@@ -141,7 +141,7 @@
   },
   {
    "ingredientId": "jambon_blanc",
-   "productName": "Saint Alby Jambon supérieur",
+   "productName": "SAINT ALBY Jambon supérieur",
    "price": 1.61,
    "unitPrice": 11.5,
    "unit": "kg",
@@ -166,7 +166,7 @@
   },
   {
    "ingredientId": "crevette",
-   "productName": "- Gambas crues ASC",
+   "productName": "Gambas crues ASC",
    "price": 9.99,
    "unitPrice": 12.49,
    "unit": "kg",
@@ -190,7 +190,7 @@
   },
   {
    "ingredientId": "fraise",
-   "productName": "Gelatelli Bûche vanille fraise",
+   "productName": "GELATELLI Bûche vanille fraise",
    "price": 5.49,
    "unitPrice": 12.2,
    "unit": "kg",
@@ -258,6 +258,18 @@
    "packLabel": "300 g",
    "url": "https://www.lidl.fr/p/sapin-moelleux-au-miel/p12324224",
    "validFrom": "2026-12-17",
+   "promo": true
+  },
+  {
+   "ingredientId": "pomme_de_terre",
+   "productName": "MATRIKET Pomme de terre",
+   "price": 2.49,
+   "unitPrice": 1.25,
+   "unit": "kg",
+   "packSize": 2,
+   "packLabel": "Le filet de 2 kg",
+   "url": "https://www.lidl.fr/p/matriket-pomme-de-terre/p66000594",
+   "validFrom": "2026-12-10",
    "promo": true
   }
  ]
