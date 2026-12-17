@@ -4,7 +4,7 @@
  "storeName": "Lidl — offres en supermarché (France entière)",
  "postalCode": "",
  "source": "store",
- "scrapedAt": "2026-12-16T15:42:07.802Z",
+ "scrapedAt": "2026-12-17T11:19:49.083Z",
  "scraperVersion": "0.1.0",
  "prices": [
   {
@@ -32,75 +32,27 @@
    "promo": true
   },
   {
-   "ingredientId": "mascarpone",
-   "productName": "MILBONA Mascarpone",
-   "price": 2.75,
-   "unitPrice": 5.5,
+   "ingredientId": "poivron",
+   "productName": "Poivron mix",
+   "price": 1.79,
+   "unitPrice": 3.58,
    "unit": "kg",
    "packSize": 0.5,
-   "packLabel": "500 g",
-   "url": "https://www.lidl.fr/p/milbona-mascarpone/p11143991",
-   "validFrom": "2026-12-10",
+   "packLabel": "Le sachet de 500 g",
+   "url": "https://www.lidl.fr/p/poivron-mix/p11151119",
+   "validFrom": "2026-12-17",
    "promo": true
   },
   {
-   "ingredientId": "huile_olive",
-   "productName": "PRIMADONNA Huile d'olive vierge extra",
-   "price": 7.99,
-   "unitPrice": 5.33,
-   "unit": "l",
+   "ingredientId": "pomme_de_terre",
+   "productName": "Pomme de terre",
+   "price": 1.99,
+   "unitPrice": 1.33,
+   "unit": "kg",
    "packSize": 1.5,
-   "packLabel": "1,5 L",
-   "url": "https://www.lidl.fr/p/primadonna-huile-d-olive-vierge-extra/p11252724",
-   "validFrom": "2026-12-10",
-   "promo": true
-  },
-  {
-   "ingredientId": "fruits_rouges_surgeles",
-   "productName": "DELUXE Bûche fruits rouges",
-   "price": 3.99,
-   "unitPrice": 7.82,
-   "unit": "kg",
-   "packSize": 0.556,
-   "packLabel": "510 / 556 g",
-   "url": "https://www.lidl.fr/p/deluxe-buche-fruits-rouges/p11254400",
-   "validFrom": "2026-12-10",
-   "promo": true
-  },
-  {
-   "ingredientId": "parmesan",
-   "productName": "DELUXE Parmigiano Reggiano",
-   "price": 2.99,
-   "unitPrice": 29.9,
-   "unit": "kg",
-   "packSize": 0.1,
-   "packLabel": "100 g",
-   "url": "https://www.lidl.fr/p/deluxe-parmigiano-reggiano/p11316163",
-   "validFrom": "2026-12-10",
-   "promo": true
-  },
-  {
-   "ingredientId": "camembert",
-   "productName": "Camembert di Buffala truffe",
-   "price": 3.99,
-   "unitPrice": 26.6,
-   "unit": "kg",
-   "packSize": 0.15,
-   "packLabel": "150 g",
-   "url": "https://www.lidl.fr/p/camembert-di-buffala-truffe/p11317227",
-   "validFrom": "2026-12-10",
-   "promo": true
-  },
-  {
-   "ingredientId": "poulet_blanc",
-   "productName": "L’ÉTAL DU VOLAILLER Fines escalopes de poulet",
-   "price": 9.99,
-   "unitPrice": 9.99,
-   "unit": "kg",
-   "packSize": 1,
-   "packLabel": "1 kg",
-   "url": "https://www.lidl.fr/p/l-etal-du-volailler-fines-escalopes-de-poulet/p11355238",
-   "validFrom": "2026-12-10",
+   "packLabel": "Le filet de 1,5 kg",
+   "url": "https://www.lidl.fr/p/pomme-de-terre/p11151201",
+   "validFrom": "2026-12-17",
    "promo": true
   },
   {
@@ -125,30 +77,6 @@
    "packLabel": "170 g",
    "url": "https://www.lidl.fr/p/l-etal-du-boucher-1-faux-filet/p11439817",
    "validFrom": "2026-12-17",
-   "promo": true
-  },
-  {
-   "ingredientId": "tomate",
-   "productName": "L'ÉTAL DU BOUCHER Tomates farcies",
-   "price": 3.64,
-   "unitPrice": 6.07,
-   "unit": "kg",
-   "packSize": 0.6,
-   "packLabel": "600 g",
-   "url": "https://www.lidl.fr/p/l-etal-du-boucher-tomates-farcies/p11439916",
-   "validFrom": "2026-12-10",
-   "promo": true
-  },
-  {
-   "ingredientId": "jambon_blanc",
-   "productName": "SAINT ALBY Jambon supérieur",
-   "price": 1.61,
-   "unitPrice": 11.5,
-   "unit": "kg",
-   "packSize": 0.14,
-   "packLabel": "140 g",
-   "url": "https://www.lidl.fr/p/saint-alby-jambon-superieur/p11445157",
-   "validFrom": "2026-12-10",
    "promo": true
   },
   {
@@ -177,66 +105,6 @@
    "promo": true
   },
   {
-   "ingredientId": "crevette",
-   "productName": "DELUXE Gambas sauvages géantes",
-   "price": 8.99,
-   "unitPrice": 17.98,
-   "unit": "kg",
-   "packSize": 0.5,
-   "packLabel": "500 g",
-   "url": "https://www.lidl.fr/p/deluxe-gambas-sauvages-geantes/p11503209",
-   "validFrom": "2026-12-10",
-   "promo": true
-  },
-  {
-   "ingredientId": "fraise",
-   "productName": "GELATELLI Bûche vanille fraise",
-   "price": 5.49,
-   "unitPrice": 12.2,
-   "unit": "kg",
-   "packSize": 0.45,
-   "packLabel": "450 g",
-   "url": "https://www.lidl.fr/p/gelatelli-buche-vanille-fraise/p11505546",
-   "validFrom": "2026-12-10",
-   "promo": true
-  },
-  {
-   "ingredientId": "ail",
-   "productName": "BOURSIN Ail & fines herbes",
-   "price": 1.62,
-   "unitPrice": 9.7,
-   "unit": "kg",
-   "packSize": 0.167,
-   "packLabel": "Le 2e produit",
-   "url": "https://www.lidl.fr/p/boursin-ail-fines-herbes/p11663288",
-   "validFrom": "2026-12-10",
-   "promo": true
-  },
-  {
-   "ingredientId": "champignon",
-   "productName": "DELUXE Coquille St Jacques et crème champignon",
-   "price": 4.99,
-   "unitPrice": 22.68,
-   "unit": "kg",
-   "packSize": 0.22,
-   "packLabel": "220 g",
-   "url": "https://www.lidl.fr/p/deluxe-coquille-st-jacques-et-creme-champignon/p11809763",
-   "validFrom": "2026-12-10",
-   "promo": true
-  },
-  {
-   "ingredientId": "orange",
-   "productName": "DELUXE Emincés de Saumon fumé à l'Orange",
-   "price": 3.99,
-   "unitPrice": 39.9,
-   "unit": "kg",
-   "packSize": 0.1,
-   "packLabel": "100 g",
-   "url": "https://www.lidl.fr/p/deluxe-eminces-de-saumon-fume-a-l-orange/p11809768",
-   "validFrom": "2026-12-10",
-   "promo": true
-  },
-  {
    "ingredientId": "beurre",
    "productName": "Beurre moulé aux cristaux de sel Gurérande",
    "price": 1.95,
@@ -258,18 +126,6 @@
    "packLabel": "300 g",
    "url": "https://www.lidl.fr/p/sapin-moelleux-au-miel/p12324224",
    "validFrom": "2026-12-17",
-   "promo": true
-  },
-  {
-   "ingredientId": "pomme_de_terre",
-   "productName": "MATRIKET Pomme de terre",
-   "price": 2.49,
-   "unitPrice": 1.25,
-   "unit": "kg",
-   "packSize": 2,
-   "packLabel": "Le filet de 2 kg",
-   "url": "https://www.lidl.fr/p/matriket-pomme-de-terre/p66000594",
-   "validFrom": "2026-12-10",
    "promo": true
   }
  ]

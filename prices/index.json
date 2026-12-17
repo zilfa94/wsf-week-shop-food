@@ -1,17 +1,51 @@
 {
- "generatedAt": "2026-12-16T15:43:55.229Z",
+ "generatedAt": "2026-12-17T11:24:14.869Z",
  "scraperVersion": "0.1.0",
  "files": [
+  {
+   "retailer": "auchan",
+   "storeId": "6453",
+   "storeName": "Auchan Click&Collect Supermarché Maisons Alfort",
+   "postalCode": "94700",
+   "serves": [
+    {
+     "postalCode": "94140",
+     "distanceKm": 2
+    }
+   ],
+   "source": "drive",
+   "scrapedAt": "2026-12-17T11:22:51.606Z",
+   "path": "auchan/6453.json",
+   "count": 634,
+   "ingredients": 70
+  },
+  {
+   "retailer": "auchan",
+   "storeId": "975",
+   "storeName": "Auchan Drive Hypermarché KREMLIN BICETRE",
+   "postalCode": "94270",
+   "serves": [
+    {
+     "postalCode": "94140",
+     "distanceKm": 4.7
+    }
+   ],
+   "source": "drive",
+   "scrapedAt": "2026-12-17T11:21:03.305Z",
+   "path": "auchan/975.json",
+   "count": 1061,
+   "ingredients": 71
+  },
   {
    "retailer": "lidl",
    "storeId": "national",
    "storeName": "Lidl — offres en supermarché (France entière)",
    "postalCode": "",
    "source": "store",
-   "scrapedAt": "2026-12-16T15:42:07.802Z",
+   "scrapedAt": "2026-12-17T11:19:49.083Z",
    "path": "lidl/national.json",
-   "count": 22,
-   "ingredients": 20
+   "count": 10,
+   "ingredients": 9
   }
  ]
 }
