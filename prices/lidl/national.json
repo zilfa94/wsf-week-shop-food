@@ -4,7 +4,7 @@
  "storeName": "Lidl — offres en supermarché (France entière)",
  "postalCode": "",
  "source": "store",
- "scrapedAt": "2026-12-20T10:29:38.681Z",
+ "scrapedAt": "2026-12-21T12:27:08.978Z",
  "scraperVersion": "0.1.0",
  "prices": [
   {
@@ -65,30 +65,6 @@
    "packLabel": "125 g",
    "url": "https://www.lidl.fr/p/ducdecoeur-12-moules-asc-farcies/p11137010",
    "validFrom": "2026-12-24",
-   "promo": true
-  },
-  {
-   "ingredientId": "poivron",
-   "productName": "Poivron mix",
-   "price": 1.79,
-   "unitPrice": 3.58,
-   "unit": "kg",
-   "packSize": 0.5,
-   "packLabel": "Le sachet de 500 g",
-   "url": "https://www.lidl.fr/p/poivron-mix/p11151119",
-   "validFrom": "2026-12-17",
-   "promo": true
-  },
-  {
-   "ingredientId": "pomme_de_terre",
-   "productName": "Pomme de terre",
-   "price": 1.99,
-   "unitPrice": 1.33,
-   "unit": "kg",
-   "packSize": 1.5,
-   "packLabel": "Le filet de 1,5 kg",
-   "url": "https://www.lidl.fr/p/pomme-de-terre/p11151201",
-   "validFrom": "2026-12-17",
    "promo": true
   },
   {
@@ -176,18 +152,6 @@
    "promo": true
   },
   {
-   "ingredientId": "crevette",
-   "productName": "DELUXE Gambas",
-   "price": 6.99,
-   "unitPrice": 23.3,
-   "unit": "kg",
-   "packSize": 0.3,
-   "packLabel": "300 g",
-   "url": "https://www.lidl.fr/p/deluxe-gambas/p11444437",
-   "validFrom": "2026-12-24",
-   "promo": true
-  },
-  {
    "ingredientId": "sel",
    "productName": "DELUXE Foie gras de canard entier au sel de guerande",
    "price": 17.99,
@@ -199,18 +163,6 @@
    "validFrom": "2026-12-17",
    "promo": true,
    "validUntil": "2026-12-21"
-  },
-  {
-   "ingredientId": "crevette",
-   "productName": "Gambas crues ASC",
-   "price": 9.99,
-   "unitPrice": 12.49,
-   "unit": "kg",
-   "packSize": 0.8,
-   "packLabel": "800 g",
-   "url": "https://www.lidl.fr/p/gambas-crues-asc/p11450045",
-   "validFrom": "2026-12-17",
-   "promo": true
   },
   {
    "ingredientId": "crevette",
@@ -282,18 +234,6 @@
    "packLabel": "300 g",
    "url": "https://www.lidl.fr/p/sapin-moelleux-au-miel/p12324224",
    "validFrom": "2026-12-17",
-   "promo": true
-  },
-  {
-   "ingredientId": "lentilles_corail",
-   "productName": "DELUXE Noix de St Jacques avec corail",
-   "price": 8.99,
-   "unitPrice": 44.95,
-   "unit": "kg",
-   "packSize": 0.2,
-   "packLabel": "200 g",
-   "url": "https://www.lidl.fr/p/deluxe-noix-de-st-jacques-avec-corail/p12324432",
-   "validFrom": "2026-12-24",
    "promo": true
   }
  ]
