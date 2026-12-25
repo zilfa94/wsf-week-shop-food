@@ -4,9 +4,21 @@
  "storeName": "Lidl — offres en supermarché (France entière)",
  "postalCode": "",
  "source": "store",
- "scrapedAt": "2026-12-24T11:59:49.717Z",
+ "scrapedAt": "2026-12-25T11:51:59.587Z",
  "scraperVersion": "0.1.0",
  "prices": [
+  {
+   "ingredientId": "mozzarella",
+   "productName": "MILBONA Mozzarella",
+   "price": 1.15,
+   "unitPrice": 5.04,
+   "unit": "kg",
+   "packSize": 0.228,
+   "packLabel": "Le 2e produit",
+   "url": "https://www.lidl.fr/p/milbona-mozzarella/p11008526",
+   "validFrom": "2026-12-30",
+   "promo": true
+  },
   {
    "ingredientId": "carotte",
    "productName": "Carotte Bio",
@@ -29,6 +41,18 @@
    "packLabel": "600 g",
    "url": "https://www.lidl.fr/p/harvest-basket-pommes-duchesse/p11030579",
    "validFrom": "2026-12-24",
+   "promo": true
+  },
+  {
+   "ingredientId": "saucisse",
+   "productName": "TOQUE DU CHEF Couscous poulet merguez",
+   "price": 3.13,
+   "unitPrice": 3.19,
+   "unit": "kg",
+   "packSize": 0.98,
+   "packLabel": "980 g",
+   "url": "https://www.lidl.fr/p/toque-du-chef-couscous-poulet-merguez/p11038317",
+   "validFrom": "2026-12-30",
    "promo": true
   },
   {
@@ -56,6 +80,18 @@
    "promo": true
   },
   {
+   "ingredientId": "pois_chiches",
+   "productName": "FRESHONA Pois chiches bocal",
+   "price": 0.87,
+   "unitPrice": 2.18,
+   "unit": "kg",
+   "packSize": 0.4,
+   "packLabel": "400 g (PNE)",
+   "url": "https://www.lidl.fr/p/freshona-pois-chiches-bocal/p11139788",
+   "validFrom": "2026-12-30",
+   "promo": true
+  },
+  {
    "ingredientId": "avocat",
    "productName": "Avocat",
    "price": 0.69,
@@ -77,6 +113,30 @@
    "packLabel": "1 kg",
    "url": "https://www.lidl.fr/p/patate-douce/p11150934",
    "validFrom": "2026-12-24",
+   "promo": true
+  },
+  {
+   "ingredientId": "thon_boite",
+   "productName": "NIXE Thon Albacore MSC",
+   "price": 4.49,
+   "unitPrice": 16.09,
+   "unit": "kg",
+   "packSize": 0.279,
+   "packLabel": "279 g (PNE)",
+   "url": "https://www.lidl.fr/p/nixe-thon-albacore-msc/p11317233",
+   "validFrom": "2026-12-30",
+   "promo": true
+  },
+  {
+   "ingredientId": "huile_olive",
+   "productName": "PRIMADONA Huile d'olive vierge extra",
+   "price": 16.75,
+   "unitPrice": 5.58,
+   "unit": "l",
+   "packSize": 3,
+   "packLabel": "3 L",
+   "url": "https://www.lidl.fr/p/primadona-huile-d-olive-vierge-extra/p11324015",
+   "validFrom": "2026-12-30",
    "promo": true
   },
   {
@@ -141,6 +201,30 @@
   },
   {
    "ingredientId": "crevette",
+   "productName": "DELUXE Gambas",
+   "price": 6.99,
+   "unitPrice": 23.3,
+   "unit": "kg",
+   "packSize": 0.3,
+   "packLabel": "300 g",
+   "url": "https://www.lidl.fr/p/deluxe-gambas/p11444437",
+   "validFrom": "2026-12-24",
+   "promo": true
+  },
+  {
+   "ingredientId": "crevette",
+   "productName": "Gambas crues ASC",
+   "price": 9.99,
+   "unitPrice": 12.49,
+   "unit": "kg",
+   "packSize": 0.8,
+   "packLabel": "800 g",
+   "url": "https://www.lidl.fr/p/gambas-crues-asc/p11450045",
+   "validFrom": "2026-12-24",
+   "promo": true
+  },
+  {
+   "ingredientId": "crevette",
    "productName": "DELUXE Cassolette au colin d'alaska, noix de saint jacques et crevettes",
    "price": 7.79,
    "unitPrice": 12.98,
@@ -164,6 +248,30 @@
    "promo": true
   },
   {
+   "ingredientId": "tomate",
+   "productName": "VEMONDO Feuilletés tomates-mozarrella",
+   "price": 1.99,
+   "unitPrice": 7.65,
+   "unit": "kg",
+   "packSize": 0.26,
+   "packLabel": "260 g",
+   "url": "https://www.lidl.fr/p/vemondo-feuilletes-tomates-mozarrella/p11505261",
+   "validFrom": "2026-12-30",
+   "promo": true
+  },
+  {
+   "ingredientId": "epinard",
+   "productName": "TOQUE DU CHEF Tortellini ricotta épinards",
+   "price": 0.89,
+   "unitPrice": 3.97,
+   "unit": "kg",
+   "packSize": 0.224,
+   "packLabel": "Le 2e produit",
+   "url": "https://www.lidl.fr/p/toque-du-chef-tortellini-ricotta-epinards/p11525899",
+   "validFrom": "2026-12-30",
+   "promo": true
+  },
+  {
    "ingredientId": "thon_boite",
    "productName": "NIXE Morceaux de thon au naturel",
    "price": 3.09,
@@ -176,6 +284,18 @@
    "promo": true
   },
   {
+   "ingredientId": "lentilles_corail",
+   "productName": "FLEURY MICHON végétranches lentilles corail",
+   "price": 2.99,
+   "unitPrice": 12.46,
+   "unit": "kg",
+   "packSize": 0.24,
+   "packLabel": "240 g",
+   "url": "https://www.lidl.fr/p/fleury-michon-vegetranches-lentilles-corail/p11818632",
+   "validFrom": "2026-12-30",
+   "promo": true
+  },
+  {
    "ingredientId": "huile_olive",
    "productName": "CARAPELLI Huile d’olive Classico",
    "price": 9.99,
@@ -185,6 +305,42 @@
    "packLabel": "1 L",
    "url": "https://www.lidl.fr/p/carapelli-huile-d-olive-classico/p12178622",
    "validFrom": "2026-12-24",
+   "promo": true
+  },
+  {
+   "ingredientId": "haricots_rouges",
+   "productName": "FLEURY MICHON Tranche végétale aux haricots rouge",
+   "price": 2.99,
+   "unitPrice": 12.46,
+   "unit": "kg",
+   "packSize": 0.24,
+   "packLabel": "240 g",
+   "url": "https://www.lidl.fr/p/fleury-michon-tranche-vegetale-aux-haricots-rouge/p12324225",
+   "validFrom": "2026-12-30",
+   "promo": true
+  },
+  {
+   "ingredientId": "lentilles_corail",
+   "productName": "DELUXE Noix de St Jacques avec corail",
+   "price": 8.99,
+   "unitPrice": 44.95,
+   "unit": "kg",
+   "packSize": 0.2,
+   "packLabel": "200 g",
+   "url": "https://www.lidl.fr/p/deluxe-noix-de-st-jacques-avec-corail/p12324432",
+   "validFrom": "2026-12-30",
+   "promo": true
+  },
+  {
+   "ingredientId": "pomme",
+   "productName": "FINDUS Pommes rissolées",
+   "price": 1.19,
+   "unitPrice": 2.32,
+   "unit": "kg",
+   "packSize": 0.513,
+   "packLabel": "Le 2e produit",
+   "url": "https://www.lidl.fr/p/findus-pommes-rissolees/p12324435",
+   "validFrom": "2026-12-30",
    "promo": true
   }
  ]
