@@ -4,7 +4,7 @@
  "storeName": "Lidl — offres en supermarché (France entière)",
  "postalCode": "",
  "source": "store",
- "scrapedAt": "2026-12-27T11:29:50.155Z",
+ "scrapedAt": "2026-12-28T13:46:21.921Z",
  "scraperVersion": "0.1.0",
  "prices": [
   {
@@ -20,30 +20,6 @@
    "promo": true
   },
   {
-   "ingredientId": "carotte",
-   "productName": "Carotte Bio",
-   "price": 1.49,
-   "unitPrice": 1.49,
-   "unit": "kg",
-   "packSize": 1,
-   "packLabel": "Le sachet de 1 kg",
-   "url": "https://www.lidl.fr/p/carotte-bio/p11029390",
-   "validFrom": "2026-12-24",
-   "promo": true
-  },
-  {
-   "ingredientId": "pomme",
-   "productName": "HARVEST BASKET Pommes Duchesse",
-   "price": 0.99,
-   "unitPrice": 1.65,
-   "unit": "kg",
-   "packSize": 0.6,
-   "packLabel": "600 g",
-   "url": "https://www.lidl.fr/p/harvest-basket-pommes-duchesse/p11030579",
-   "validFrom": "2026-12-24",
-   "promo": true
-  },
-  {
    "ingredientId": "saucisse",
    "productName": "TOQUE DU CHEF Couscous poulet merguez",
    "price": 3.13,
@@ -56,30 +32,6 @@
    "promo": true
   },
   {
-   "ingredientId": "chevre_frais",
-   "productName": "CHÊNE D'ARGENT Fromage de chèvre frais",
-   "price": 1.51,
-   "unitPrice": 7.55,
-   "unit": "kg",
-   "packSize": 0.2,
-   "packLabel": "200 g",
-   "url": "https://www.lidl.fr/p/chene-d-argent-fromage-de-chevre-frais/p11039854",
-   "validFrom": "2026-12-24",
-   "promo": true
-  },
-  {
-   "ingredientId": "moules",
-   "productName": "DUCDECOEUR 12 moules ASC farcies",
-   "price": 3.39,
-   "unitPrice": 27.12,
-   "unit": "kg",
-   "packSize": 0.125,
-   "packLabel": "125 g",
-   "url": "https://www.lidl.fr/p/ducdecoeur-12-moules-asc-farcies/p11137010",
-   "validFrom": "2026-12-24",
-   "promo": true
-  },
-  {
    "ingredientId": "pois_chiches",
    "productName": "FRESHONA Pois chiches bocal",
    "price": 0.87,
@@ -89,30 +41,6 @@
    "packLabel": "400 g (PNE)",
    "url": "https://www.lidl.fr/p/freshona-pois-chiches-bocal/p11139788",
    "validFrom": "2026-12-30",
-   "promo": true
-  },
-  {
-   "ingredientId": "avocat",
-   "productName": "Avocat",
-   "price": 0.69,
-   "unitPrice": 0.69,
-   "unit": "piece",
-   "packSize": 1,
-   "packLabel": "La pièce",
-   "url": "https://www.lidl.fr/p/avocat/p11150914",
-   "validFrom": "2026-12-24",
-   "promo": true
-  },
-  {
-   "ingredientId": "patate_douce",
-   "productName": "Patate douce",
-   "price": 1.18,
-   "unitPrice": 1.18,
-   "unit": "kg",
-   "packSize": 1,
-   "packLabel": "1 kg",
-   "url": "https://www.lidl.fr/p/patate-douce/p11150934",
-   "validFrom": "2026-12-24",
    "promo": true
   },
   {
@@ -140,66 +68,6 @@
    "promo": true
   },
   {
-   "ingredientId": "pomme",
-   "productName": "DELUXE Pommes duchesse truffe",
-   "price": 3.49,
-   "unitPrice": 5.82,
-   "unit": "kg",
-   "packSize": 0.6,
-   "packLabel": "600 g",
-   "url": "https://www.lidl.fr/p/deluxe-pommes-duchesse-truffe/p11328530",
-   "validFrom": "2026-12-24",
-   "promo": true
-  },
-  {
-   "ingredientId": "beurre",
-   "productName": "ENVIA Beurre gastronomique doux",
-   "price": 1.79,
-   "unitPrice": 7.16,
-   "unit": "kg",
-   "packSize": 0.25,
-   "packLabel": "250 g",
-   "url": "https://www.lidl.fr/p/envia-beurre-gastronomique-doux/p11364004",
-   "validFrom": "2026-12-24",
-   "promo": true
-  },
-  {
-   "ingredientId": "oeuf",
-   "productName": "DELUXE Œufs de truite",
-   "price": 4.99,
-   "unitPrice": 62.38,
-   "unit": "kg",
-   "packSize": 0.08,
-   "packLabel": "80 g",
-   "url": "https://www.lidl.fr/p/deluxe-oeufs-de-truite/p11434866",
-   "validFrom": "2026-12-24",
-   "promo": true
-  },
-  {
-   "ingredientId": "beurre",
-   "productName": "ENVIA Beurre gastronomique",
-   "price": 1.79,
-   "unitPrice": 7.16,
-   "unit": "kg",
-   "packSize": 0.25,
-   "packLabel": "250 g",
-   "url": "https://www.lidl.fr/p/envia-beurre-gastronomique/p11435526",
-   "validFrom": "2026-12-24",
-   "promo": true
-  },
-  {
-   "ingredientId": "crevette",
-   "productName": "Crevettes",
-   "price": 6.99,
-   "unitPrice": 6.99,
-   "unit": "kg",
-   "packSize": 1,
-   "packLabel": "1 kg",
-   "url": "https://www.lidl.fr/p/crevettes/p11442757",
-   "validFrom": "2026-12-24",
-   "promo": true
-  },
-  {
    "ingredientId": "crevette",
    "productName": "DELUXE Gambas",
    "price": 6.99,
@@ -220,30 +88,6 @@
    "packSize": 0.8,
    "packLabel": "800 g",
    "url": "https://www.lidl.fr/p/gambas-crues-asc/p11450045",
-   "validFrom": "2026-12-24",
-   "promo": true
-  },
-  {
-   "ingredientId": "crevette",
-   "productName": "DELUXE Cassolette au colin d'alaska, noix de saint jacques et crevettes",
-   "price": 7.79,
-   "unitPrice": 12.98,
-   "unit": "kg",
-   "packSize": 0.6,
-   "packLabel": "600 g",
-   "url": "https://www.lidl.fr/p/deluxe-cassolette-au-colin-d-alaska-noix-de-saint-jacques-et-crevettes/p11501868",
-   "validFrom": "2026-12-24",
-   "promo": true
-  },
-  {
-   "ingredientId": "pomme_de_terre",
-   "productName": "DELUXE Ecrasé de pomme de terre truffe",
-   "price": 2.99,
-   "unitPrice": 7.48,
-   "unit": "kg",
-   "packSize": 0.4,
-   "packLabel": "400 g",
-   "url": "https://www.lidl.fr/p/deluxe-ecrase-de-pomme-de-terre-truffe/p11502580",
    "validFrom": "2026-12-24",
    "promo": true
   },
@@ -272,18 +116,6 @@
    "promo": true
   },
   {
-   "ingredientId": "thon_boite",
-   "productName": "NIXE Morceaux de thon au naturel",
-   "price": 3.09,
-   "unitPrice": 12.08,
-   "unit": "kg",
-   "packSize": 0.256,
-   "packLabel": "Le 2e produit",
-   "url": "https://www.lidl.fr/p/nixe-morceaux-de-thon-au-naturel/p11654106",
-   "validFrom": "2026-12-24",
-   "promo": true
-  },
-  {
    "ingredientId": "lentilles_corail",
    "productName": "FLEURY MICHON végétranches lentilles corail",
    "price": 2.99,
@@ -293,18 +125,6 @@
    "packLabel": "240 g",
    "url": "https://www.lidl.fr/p/fleury-michon-vegetranches-lentilles-corail/p11818632",
    "validFrom": "2026-12-30",
-   "promo": true
-  },
-  {
-   "ingredientId": "huile_olive",
-   "productName": "CARAPELLI Huile d’olive Classico",
-   "price": 9.99,
-   "unitPrice": 9.99,
-   "unit": "l",
-   "packSize": 1,
-   "packLabel": "1 L",
-   "url": "https://www.lidl.fr/p/carapelli-huile-d-olive-classico/p12178622",
-   "validFrom": "2026-12-24",
    "promo": true
   },
   {
