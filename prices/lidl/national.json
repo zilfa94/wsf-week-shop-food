@@ -4,7 +4,7 @@
  "storeName": "Lidl — offres en supermarché (France entière)",
  "postalCode": "",
  "source": "store",
- "scrapedAt": "2026-12-30T12:24:39.772Z",
+ "scrapedAt": "2026-12-31T12:47:20.568Z",
  "scraperVersion": "0.1.0",
  "prices": [
   {
@@ -16,6 +16,30 @@
    "packSize": 0.228,
    "packLabel": "Le 2e produit",
    "url": "https://www.lidl.fr/p/milbona-mozzarella/p11008526",
+   "validFrom": "2026-12-30",
+   "promo": true
+  },
+  {
+   "ingredientId": "pomme_de_terre",
+   "productName": "Pomme de terre à chair ferme",
+   "price": 3.02,
+   "unitPrice": 1.51,
+   "unit": "kg",
+   "packSize": 2,
+   "packLabel": "Le filet de 2 kg",
+   "url": "https://www.lidl.fr/p/pomme-de-terre-a-chair-ferme/p11029604",
+   "validFrom": "2026-12-30",
+   "promo": true
+  },
+  {
+   "ingredientId": "pomme",
+   "productName": "Pomme Golden",
+   "price": 2.3,
+   "unitPrice": 1.54,
+   "unit": "kg",
+   "packSize": 1.5,
+   "packLabel": "Le sachet de 1,5 kg",
+   "url": "https://www.lidl.fr/p/pomme-golden/p11030111",
    "validFrom": "2026-12-30",
    "promo": true
   },
